@@ -14,7 +14,7 @@ export const PROFILE = {
   // Set avatarUrl to a local image path (e.g. '/avatar.jpg') when ready to replace the geometric placeholder
   avatarUrl: '',
   socials: {
-    github: 'https://github.com',
+    github: 'https://github.com/swarnayashvanth73',
     linkedin: 'https://linkedin.com',
     email: 'mailto:swarna.yashvanth@example.com',
   },
@@ -156,9 +156,30 @@ export const SKILL_CATEGORIES = [
   },
 ];
 
-export const PROJECT_FILTERS = ['All', 'Python', 'C', 'HTML & CSS'];
+export const PROJECT_FILTERS = ['All', 'JavaScript', 'Python', 'C', 'HTML & CSS'];
 
 export const PROJECTS = [
+  {
+    id: 'voxread',
+    title: 'VoxRead — Assistive Reading Companion',
+    category: 'JavaScript',
+    year: '2026',
+    badge: 'Featured · Accessibility',
+    summary:
+      'A client-side assistive reading, cross-lingual study, and Text-to-Speech (TTS) web app transforming campus PDFs, exam timetables, and STEM formulas into synchronized audio.',
+    description:
+      'Built for Campus Accessibility & Inclusion (Problem Statement 37), VoxRead runs 100% in the browser with zero backend servers. It parses PDF, DOCX, and Markdown files locally, normalizes tables and STEM notation for speech, and provides hybrid Web Speech + Piper VITS WASM audio alongside translation, summarization, grounded Q&A, and dyslexia-friendly reading modes.',
+    techStack: ['React & Vite', 'JavaScript', 'Tailwind CSS', 'Web Speech & WASM', 'pdfjs-dist'],
+    highlights: [
+      'Client-side PDF/DOCX parsing with STEM, acronym, and exam table speech normalization',
+      'Hybrid TTS engine combining OS Natural Voices, Piper VITS WASM, and offline .wav export',
+      'Cross-lingual translation, 3-mode summarization, and grounded "Ask Doubts" BM25 Q&A',
+      'Synchronized karaoke highlighting, dyslexia reading ruler, Bionic Reading, and WCAG themes',
+    ],
+    gradient: 'from-cyan-500/35 via-blue-600/25 to-slate-900',
+    githubUrl: 'https://github.com/swarnayashvanth73/Voxread',
+    demoUrl: 'https://github.com/swarnayashvanth73/Voxread',
+  },
   {
     id: 'algo-study-hub',
     title: 'CSE Study & Snippet Vault',
